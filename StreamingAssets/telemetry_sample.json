@@ -1,0 +1,1018 @@
+{
+  "frames": [
+    {
+      "schema_version": 1,
+      "turbine_id": "T1",
+      "tick": 0,
+      "asset_time_h": 0.0,
+      "elapsed_s": 0.0,
+      "scenario": "gearbox_degradation",
+      "healthy_asset": false,
+      "environment": {
+        "wind_speed_ms": 6.808,
+        "ambient_temp_c": 7.91,
+        "rotor_rpm": 3.945,
+        "active_power_kw": 110.42,
+        "yaw_deg": 187.21
+      },
+      "signals": [
+        {
+          "id": "wind_speed_ms",
+          "unit": "m/s",
+          "value": 6.8078,
+          "true": 6.8078,
+          "measured": 6.8078
+        },
+        {
+          "id": "ambient_temp_c",
+          "unit": "degC",
+          "value": 7.9103,
+          "true": 7.9103,
+          "measured": 7.9103
+        },
+        {
+          "id": "rotor_rpm",
+          "unit": "rpm",
+          "value": 3.9451,
+          "true": 3.9451,
+          "measured": 3.9451
+        },
+        {
+          "id": "active_power_kw",
+          "unit": "kW",
+          "value": 110.4233,
+          "true": 110.4233,
+          "measured": 110.4233
+        },
+        {
+          "id": "power_ratio",
+          "unit": "0-1",
+          "value": 0.9993,
+          "true": 0.9993,
+          "measured": 0.9993
+        },
+        {
+          "id": "yaw_deg",
+          "unit": "deg",
+          "value": 187.2111,
+          "true": 187.2111,
+          "measured": 187.2111
+        },
+        {
+          "id": "gearbox_temp_c",
+          "unit": "degC",
+          "value": 57.5814,
+          "true": 57.5814,
+          "measured": 57.5814
+        },
+        {
+          "id": "gearbox_temp_rise_c",
+          "unit": "degC",
+          "value": 0.0352,
+          "true": 0.0352,
+          "measured": 0.0352
+        },
+        {
+          "id": "gearbox_vibration_mm_s",
+          "unit": "mm/s",
+          "value": 1.7007,
+          "true": 1.7007,
+          "measured": 1.7007
+        },
+        {
+          "id": "nacelle_vibration_mm_s",
+          "unit": "mm/s",
+          "value": 0.8625,
+          "true": 0.8625,
+          "measured": 0.8625
+        },
+        {
+          "id": "generator_winding_temp_c",
+          "unit": "degC",
+          "value": 71.4235,
+          "true": 71.4235,
+          "measured": 71.4235
+        },
+        {
+          "id": "converter_faults",
+          "unit": "count",
+          "value": 0.0,
+          "true": 0.0,
+          "measured": 0.0
+        },
+        {
+          "id": "pitch_angle_deg",
+          "unit": "deg",
+          "value": -0.3439,
+          "true": -0.3439,
+          "measured": -0.3439
+        },
+        {
+          "id": "pitch_position_error_deg",
+          "unit": "deg",
+          "value": 0.2254,
+          "true": 0.2254,
+          "measured": 0.2254
+        },
+        {
+          "id": "blade_pass_hz",
+          "unit": "Hz",
+          "value": 0.1973,
+          "true": 0.1973,
+          "measured": 0.1973
+        },
+        {
+          "id": "rotor_angle_deg",
+          "unit": "deg",
+          "value": 0.0,
+          "true": 0.0,
+          "measured": 0.0
+        },
+        {
+          "id": "rotor_imbalance_index",
+          "unit": "0-1",
+          "value": 0.0,
+          "true": 0.0,
+          "measured": 0.0
+        },
+        {
+          "id": "main_bearing_temp",
+          "unit": "degC",
+          "value": 22.9159,
+          "true": 22.9159,
+          "measured": 22.9159
+        },
+        {
+          "id": "main_bearing_vibration",
+          "unit": "mm/s",
+          "value": 1.3842,
+          "true": 1.3842,
+          "measured": 1.3842
+        }
+      ],
+      "components": [
+        {
+          "id": "blade_set",
+          "label": "Blade Set",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 0.8625,
+              "unit": "mm/s",
+              "warn": 2.6,
+              "critical": 6.0,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "rotor_imbalance_index",
+              "value": 0.0,
+              "unit": "0-1",
+              "warn": 0.2,
+              "critical": 0.8,
+              "severity": 0.0,
+              "weight": 0.7,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "main_bearing",
+          "label": "Main Bearing",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 0.8625,
+              "unit": "mm/s",
+              "warn": 2.2,
+              "critical": 5.2,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "gearbox_temp_rise_c",
+              "value": 0.0352,
+              "unit": "degC",
+              "warn": 6.0,
+              "critical": 15.0,
+              "severity": 0.0,
+              "weight": 0.45,
+              "contribution": 0.0
+            },
+            {
+              "signal": "wind_speed_ms",
+              "value": 6.8078,
+              "unit": "m/s",
+              "warn": 18.0,
+              "critical": 24.0,
+              "severity": 0.0,
+              "weight": 0.25,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "gearbox",
+          "label": "Gearbox",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "gearbox_vibration_mm_s",
+              "value": 1.7007,
+              "unit": "mm/s",
+              "warn": 3.2,
+              "critical": 7.5,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "gearbox_temp_rise_c",
+              "value": 0.0352,
+              "unit": "degC",
+              "warn": 6.0,
+              "critical": 15.0,
+              "severity": 0.0,
+              "weight": 0.85,
+              "contribution": 0.0
+            },
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 0.8625,
+              "unit": "mm/s",
+              "warn": 2.8,
+              "critical": 6.0,
+              "severity": 0.0,
+              "weight": 0.4,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "generator",
+          "label": "Generator",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "generator_winding_temp_c",
+              "value": 71.4235,
+              "unit": "degC",
+              "warn": 105.0,
+              "critical": 140.0,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "converter_faults",
+              "value": 0.0,
+              "unit": "count",
+              "warn": 0.25,
+              "critical": 1.0,
+              "severity": 0.0,
+              "weight": 0.8,
+              "contribution": 0.0
+            },
+            {
+              "signal": "power_ratio",
+              "value": 0.9993,
+              "unit": "0-1",
+              "warn": 0.55,
+              "critical": 0.25,
+              "severity": 0.0,
+              "weight": 0.55,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "pitch_system",
+          "label": "Pitch System",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "pitch_position_error_deg",
+              "value": 0.2254,
+              "unit": "deg",
+              "warn": 1.2,
+              "critical": 5.0,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "pitch_angle_deg",
+              "value": -0.3439,
+              "unit": "deg",
+              "warn": 2.5,
+              "critical": 9.0,
+              "severity": 0.0,
+              "weight": 0.6,
+              "contribution": 0.0
+            },
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 0.8625,
+              "unit": "mm/s",
+              "warn": 2.6,
+              "critical": 5.6,
+              "severity": 0.0,
+              "weight": 0.3,
+              "contribution": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "turbine_id": "T1",
+      "tick": 480,
+      "asset_time_h": 480.0,
+      "elapsed_s": 60.0,
+      "scenario": "gearbox_degradation",
+      "healthy_asset": false,
+      "environment": {
+        "wind_speed_ms": 10.345,
+        "ambient_temp_c": 7.618,
+        "rotor_rpm": 9.577,
+        "active_power_kw": 1531.24,
+        "yaw_deg": 186.55
+      },
+      "signals": [
+        {
+          "id": "wind_speed_ms",
+          "unit": "m/s",
+          "value": 10.3449,
+          "true": 10.3449,
+          "measured": 10.3449
+        },
+        {
+          "id": "ambient_temp_c",
+          "unit": "degC",
+          "value": 7.6183,
+          "true": 7.6183,
+          "measured": 7.6183
+        },
+        {
+          "id": "rotor_rpm",
+          "unit": "rpm",
+          "value": 9.577,
+          "true": 9.577,
+          "measured": 9.577
+        },
+        {
+          "id": "active_power_kw",
+          "unit": "kW",
+          "value": 1531.2372,
+          "true": 1531.2372,
+          "measured": 1531.2372
+        },
+        {
+          "id": "power_ratio",
+          "unit": "0-1",
+          "value": 0.9687,
+          "true": 0.9687,
+          "measured": 0.9687
+        },
+        {
+          "id": "yaw_deg",
+          "unit": "deg",
+          "value": 186.5535,
+          "true": 186.5535,
+          "measured": 186.5535
+        },
+        {
+          "id": "gearbox_temp_c",
+          "unit": "degC",
+          "value": 76.4608,
+          "true": 76.4608,
+          "measured": 76.4608
+        },
+        {
+          "id": "gearbox_temp_rise_c",
+          "unit": "degC",
+          "value": 11.1611,
+          "true": 11.1611,
+          "measured": 11.1611
+        },
+        {
+          "id": "gearbox_vibration_mm_s",
+          "unit": "mm/s",
+          "value": 4.8982,
+          "true": 4.8982,
+          "measured": 4.8982
+        },
+        {
+          "id": "nacelle_vibration_mm_s",
+          "unit": "mm/s",
+          "value": 1.8302,
+          "true": 1.8302,
+          "measured": 1.8302
+        },
+        {
+          "id": "generator_winding_temp_c",
+          "unit": "degC",
+          "value": 86.854,
+          "true": 86.854,
+          "measured": 86.854
+        },
+        {
+          "id": "converter_faults",
+          "unit": "count",
+          "value": 0.0,
+          "true": 0.0,
+          "measured": 0.0
+        },
+        {
+          "id": "pitch_angle_deg",
+          "unit": "deg",
+          "value": -0.3718,
+          "true": -0.3718,
+          "measured": -0.3718
+        },
+        {
+          "id": "pitch_position_error_deg",
+          "unit": "deg",
+          "value": 0.2192,
+          "true": 0.2192,
+          "measured": 0.2192
+        },
+        {
+          "id": "blade_pass_hz",
+          "unit": "Hz",
+          "value": 0.4788,
+          "true": 0.4788,
+          "measured": 0.4788
+        },
+        {
+          "id": "rotor_angle_deg",
+          "unit": "deg",
+          "value": 170.2243,
+          "true": 170.2243,
+          "measured": 170.2243
+        },
+        {
+          "id": "rotor_imbalance_index",
+          "unit": "0-1",
+          "value": 0.0,
+          "true": 0.0,
+          "measured": 0.0
+        },
+        {
+          "id": "main_bearing_temp",
+          "unit": "degC",
+          "value": 26.6532,
+          "true": 26.6532,
+          "measured": 26.6532
+        },
+        {
+          "id": "main_bearing_vibration",
+          "unit": "mm/s",
+          "value": 1.7143,
+          "true": 1.7143,
+          "measured": 1.7143
+        }
+      ],
+      "components": [
+        {
+          "id": "blade_set",
+          "label": "Blade Set",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 1.8302,
+              "unit": "mm/s",
+              "warn": 2.6,
+              "critical": 6.0,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "rotor_imbalance_index",
+              "value": 0.0,
+              "unit": "0-1",
+              "warn": 0.2,
+              "critical": 0.8,
+              "severity": 0.0,
+              "weight": 0.7,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "main_bearing",
+          "label": "Main Bearing",
+          "health": 0.5012,
+          "state": "warning",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "gearbox_temp_rise_c",
+              "value": 11.1611,
+              "unit": "degC",
+              "warn": 6.0,
+              "critical": 15.0,
+              "severity": 0.5735,
+              "weight": 0.45,
+              "contribution": 1.0
+            },
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 1.8302,
+              "unit": "mm/s",
+              "warn": 2.2,
+              "critical": 5.2,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "wind_speed_ms",
+              "value": 10.3449,
+              "unit": "m/s",
+              "warn": 18.0,
+              "critical": 24.0,
+              "severity": 0.0,
+              "weight": 0.25,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "gearbox",
+          "label": "Gearbox",
+          "health": 0.4537,
+          "state": "warning",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "gearbox_temp_rise_c",
+              "value": 11.1611,
+              "unit": "degC",
+              "warn": 6.0,
+              "critical": 15.0,
+              "severity": 0.5735,
+              "weight": 0.85,
+              "contribution": 0.55242
+            },
+            {
+              "signal": "gearbox_vibration_mm_s",
+              "value": 4.8982,
+              "unit": "mm/s",
+              "warn": 3.2,
+              "critical": 7.5,
+              "severity": 0.3949,
+              "weight": 1.0,
+              "contribution": 0.44758
+            },
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 1.8302,
+              "unit": "mm/s",
+              "warn": 2.8,
+              "critical": 6.0,
+              "severity": 0.0,
+              "weight": 0.4,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "generator",
+          "label": "Generator",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "generator_winding_temp_c",
+              "value": 86.854,
+              "unit": "degC",
+              "warn": 105.0,
+              "critical": 140.0,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "converter_faults",
+              "value": 0.0,
+              "unit": "count",
+              "warn": 0.25,
+              "critical": 1.0,
+              "severity": 0.0,
+              "weight": 0.8,
+              "contribution": 0.0
+            },
+            {
+              "signal": "power_ratio",
+              "value": 0.9687,
+              "unit": "0-1",
+              "warn": 0.55,
+              "critical": 0.25,
+              "severity": 0.0,
+              "weight": 0.55,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "pitch_system",
+          "label": "Pitch System",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "pitch_position_error_deg",
+              "value": 0.2192,
+              "unit": "deg",
+              "warn": 1.2,
+              "critical": 5.0,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "pitch_angle_deg",
+              "value": -0.3718,
+              "unit": "deg",
+              "warn": 2.5,
+              "critical": 9.0,
+              "severity": 0.0,
+              "weight": 0.6,
+              "contribution": 0.0
+            },
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 1.8302,
+              "unit": "mm/s",
+              "warn": 2.6,
+              "critical": 5.6,
+              "severity": 0.0,
+              "weight": 0.3,
+              "contribution": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "turbine_id": "T1",
+      "tick": 960,
+      "asset_time_h": 960.0,
+      "elapsed_s": 120.0,
+      "scenario": "gearbox_degradation",
+      "healthy_asset": false,
+      "environment": {
+        "wind_speed_ms": 11.764,
+        "ambient_temp_c": 7.783,
+        "rotor_rpm": 12.156,
+        "active_power_kw": 3069.69,
+        "yaw_deg": 185.9
+      },
+      "signals": [
+        {
+          "id": "wind_speed_ms",
+          "unit": "m/s",
+          "value": 11.7638,
+          "true": 11.7638,
+          "measured": 11.7638
+        },
+        {
+          "id": "ambient_temp_c",
+          "unit": "degC",
+          "value": 7.7829,
+          "true": 7.7829,
+          "measured": 7.7829
+        },
+        {
+          "id": "rotor_rpm",
+          "unit": "rpm",
+          "value": 12.1556,
+          "true": 12.1556,
+          "measured": 12.1556
+        },
+        {
+          "id": "active_power_kw",
+          "unit": "kW",
+          "value": 3069.6892,
+          "true": 3069.6892,
+          "measured": 3069.6892
+        },
+        {
+          "id": "power_ratio",
+          "unit": "0-1",
+          "value": 0.9497,
+          "true": 0.9497,
+          "measured": 0.9497
+        },
+        {
+          "id": "yaw_deg",
+          "unit": "deg",
+          "value": 185.8996,
+          "true": 185.8996,
+          "measured": 185.8996
+        },
+        {
+          "id": "gearbox_temp_c",
+          "unit": "degC",
+          "value": 87.2401,
+          "true": 87.2401,
+          "measured": 87.2401
+        },
+        {
+          "id": "gearbox_temp_rise_c",
+          "unit": "degC",
+          "value": 18.0921,
+          "true": 18.0921,
+          "measured": 18.0921
+        },
+        {
+          "id": "gearbox_vibration_mm_s",
+          "unit": "mm/s",
+          "value": 6.8222,
+          "true": 6.8222,
+          "measured": 6.8222
+        },
+        {
+          "id": "nacelle_vibration_mm_s",
+          "unit": "mm/s",
+          "value": 2.3733,
+          "true": 2.3733,
+          "measured": 2.3733
+        },
+        {
+          "id": "generator_winding_temp_c",
+          "unit": "degC",
+          "value": 94.0343,
+          "true": 94.0343,
+          "measured": 94.0343
+        },
+        {
+          "id": "converter_faults",
+          "unit": "count",
+          "value": 0.0,
+          "true": 0.0,
+          "measured": 0.0
+        },
+        {
+          "id": "pitch_angle_deg",
+          "unit": "deg",
+          "value": -0.423,
+          "true": -0.423,
+          "measured": -0.423
+        },
+        {
+          "id": "pitch_position_error_deg",
+          "unit": "deg",
+          "value": 0.2242,
+          "true": 0.2242,
+          "measured": 0.2242
+        },
+        {
+          "id": "blade_pass_hz",
+          "unit": "Hz",
+          "value": 0.6078,
+          "true": 0.6078,
+          "measured": 0.6078
+        },
+        {
+          "id": "rotor_angle_deg",
+          "unit": "deg",
+          "value": 61.5527,
+          "true": 61.5527,
+          "measured": 61.5527
+        },
+        {
+          "id": "rotor_imbalance_index",
+          "unit": "0-1",
+          "value": 0.0,
+          "true": 0.0,
+          "measured": 0.0
+        },
+        {
+          "id": "main_bearing_temp",
+          "unit": "degC",
+          "value": 28.6249,
+          "true": 28.6249,
+          "measured": 28.6249
+        },
+        {
+          "id": "main_bearing_vibration",
+          "unit": "mm/s",
+          "value": 1.8512,
+          "true": 1.8512,
+          "measured": 1.8512
+        }
+      ],
+      "components": [
+        {
+          "id": "blade_set",
+          "label": "Blade Set",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 2.3733,
+              "unit": "mm/s",
+              "warn": 2.6,
+              "critical": 6.0,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "rotor_imbalance_index",
+              "value": 0.0,
+              "unit": "0-1",
+              "warn": 0.2,
+              "critical": 0.8,
+              "severity": 0.0,
+              "weight": 0.7,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "main_bearing",
+          "label": "Main Bearing",
+          "health": 0.1276,
+          "state": "critical",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "gearbox_temp_rise_c",
+              "value": 18.0921,
+              "unit": "degC",
+              "warn": 6.0,
+              "critical": 15.0,
+              "severity": 1.0,
+              "weight": 0.45,
+              "contribution": 0.88626
+            },
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 2.3733,
+              "unit": "mm/s",
+              "warn": 2.2,
+              "critical": 5.2,
+              "severity": 0.0578,
+              "weight": 1.0,
+              "contribution": 0.11374
+            },
+            {
+              "signal": "wind_speed_ms",
+              "value": 11.7638,
+              "unit": "m/s",
+              "warn": 18.0,
+              "critical": 24.0,
+              "severity": 0.0,
+              "weight": 0.25,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "gearbox",
+          "label": "Gearbox",
+          "health": 0.0372,
+          "state": "critical",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "gearbox_temp_rise_c",
+              "value": 18.0921,
+              "unit": "degC",
+              "warn": 6.0,
+              "critical": 15.0,
+              "severity": 1.0,
+              "weight": 0.85,
+              "contribution": 0.50225
+            },
+            {
+              "signal": "gearbox_vibration_mm_s",
+              "value": 6.8222,
+              "unit": "mm/s",
+              "warn": 3.2,
+              "critical": 7.5,
+              "severity": 0.8424,
+              "weight": 1.0,
+              "contribution": 0.49775
+            },
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 2.3733,
+              "unit": "mm/s",
+              "warn": 2.8,
+              "critical": 6.0,
+              "severity": 0.0,
+              "weight": 0.4,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "generator",
+          "label": "Generator",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "generator_winding_temp_c",
+              "value": 94.0343,
+              "unit": "degC",
+              "warn": 105.0,
+              "critical": 140.0,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "converter_faults",
+              "value": 0.0,
+              "unit": "count",
+              "warn": 0.25,
+              "critical": 1.0,
+              "severity": 0.0,
+              "weight": 0.8,
+              "contribution": 0.0
+            },
+            {
+              "signal": "power_ratio",
+              "value": 0.9497,
+              "unit": "0-1",
+              "warn": 0.55,
+              "critical": 0.25,
+              "severity": 0.0,
+              "weight": 0.55,
+              "contribution": 0.0
+            }
+          ]
+        },
+        {
+          "id": "pitch_system",
+          "label": "Pitch System",
+          "health": 1.0,
+          "state": "healthy",
+          "trend": 0.0,
+          "factors": [
+            {
+              "signal": "pitch_position_error_deg",
+              "value": 0.2242,
+              "unit": "deg",
+              "warn": 1.2,
+              "critical": 5.0,
+              "severity": 0.0,
+              "weight": 1.0,
+              "contribution": 0.0
+            },
+            {
+              "signal": "pitch_angle_deg",
+              "value": -0.423,
+              "unit": "deg",
+              "warn": 2.5,
+              "critical": 9.0,
+              "severity": 0.0,
+              "weight": 0.6,
+              "contribution": 0.0
+            },
+            {
+              "signal": "nacelle_vibration_mm_s",
+              "value": 2.3733,
+              "unit": "mm/s",
+              "warn": 2.6,
+              "critical": 5.6,
+              "severity": 0.0,
+              "weight": 0.3,
+              "contribution": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
